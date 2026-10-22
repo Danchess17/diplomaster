@@ -1,0 +1,8 @@
+# Install PyTorch for your CUDA/CPU first, then:
+#   pip install -r requirements.txt
+torch>=2.0
+torchvision>=0.15
+medmnist
+tqdm
+matplotlib>=3.9
+numpy
